@@ -959,5 +959,8 @@
     "name": "Name",
     "asc": "Ascending (click for descending)",
     "desc": "Descending (click for ascending)"
+  },
+  "footer": {
+    "tagline": "Clean & real-time server status monitoring dashboard"
   }
 }
