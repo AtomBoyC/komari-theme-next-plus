@@ -739,8 +739,12 @@
         "description": "文本延遲統計"
       },
       "qualityBars": {
-        "label": "歷史塊",
-        "description": "延遲與丟包歷史塊"
+        "label": "歷史色塊條",
+        "description": "顯示 24h 延遲與丟包彩色進度條"
+      },
+      "text": {
+        "label": "僅純文字",
+        "description": "僅顯示文字延遲統計"
       }
     },
     "statusDesigns": {

@@ -103,14 +103,14 @@ const ThemeSwitcher = () => {
 
   const cardDesigns: { value: CardDesign; label: string; description: string }[] = [
     {
-      value: 'default',
-      label: t('themeCustomizer.cardDesigns.default.label', { defaultValue: 'Default' }),
-      description: t('themeCustomizer.cardDesigns.default.description', { defaultValue: 'Text ping statistics' }),
+      value: 'quality-bars',
+      label: t('themeCustomizer.cardDesigns.qualityBars.label', { defaultValue: '历史色块条' }),
+      description: t('themeCustomizer.cardDesigns.qualityBars.description', { defaultValue: '显示 24h 延迟与丢包彩色进度条' }),
     },
     {
-      value: 'quality-bars',
-      label: t('themeCustomizer.cardDesigns.qualityBars.label', { defaultValue: 'History Bars' }),
-      description: t('themeCustomizer.cardDesigns.qualityBars.description', { defaultValue: 'Latency and packet loss block history' }),
+      value: 'text',
+      label: t('themeCustomizer.cardDesigns.text.label', { defaultValue: '仅纯文本' }),
+      description: t('themeCustomizer.cardDesigns.text.description', { defaultValue: '仅显示文字延迟统计' }),
     },
   ];
 

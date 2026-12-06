@@ -847,8 +847,12 @@
         "label": "默认"
       },
       "qualityBars": {
-        "description": "延迟与丢包历史块",
-        "label": "历史块"
+        "label": "历史色块条",
+        "description": "显示 24h 延迟与丢包彩色进度条"
+      },
+      "text": {
+        "label": "仅纯文本",
+        "description": "仅显示文字延迟统计"
       }
     },
     "cardExtraBlurIntensity": "额外模糊强度",

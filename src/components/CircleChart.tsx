@@ -109,7 +109,7 @@ export default function CircleChart({
   }
 
   return (
-    <div className="flex flex-col items-center justify-center p-1.5 min-w-0 w-full">
+    <div className="flex flex-col items-center justify-center py-1.5 px-0 min-w-0 w-full">
       <div className="h-[88px] w-[88px] relative shrink-0">
         {renderSVG(40, 9)}
         <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
@@ -120,10 +120,10 @@ export default function CircleChart({
       </div>
 
       {/* Labels */}
-      <div className="text-center mt-2 w-full min-w-0 px-0.5">
+      <div className="text-center mt-2 w-full min-w-0">
         <div className="text-xs font-semibold text-foreground/90 leading-tight truncate">{label}</div>
         {subLabel && (
-          <div className="text-[11px] font-mono tabular-nums text-muted-foreground mt-0.5 leading-tight truncate">
+          <div className="text-[10.5px] font-mono tabular-nums tracking-tight text-foreground/70 dark:text-muted-foreground mt-0.5 leading-tight whitespace-nowrap">
             {subLabel}
           </div>
         )}

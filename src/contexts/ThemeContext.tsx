@@ -25,7 +25,7 @@ export type ColorTheme =
   | "aurora"
   | "amber";
 export type CardLayout = "classic" | "modern" | "minimal" | "detailed" | "compact";
-export type CardDesign = "default" | "quality-bars";
+export type CardDesign = "quality-bars" | "text";
 export type StatusDesign = "default" | "speed";
 export type GraphDesign = "circle" | "progress" | "bar" | "minimal";
 export type NodeViewMode = "grid" | "table";
@@ -138,7 +138,7 @@ const COLOR_THEMES: ColorTheme[] = [
   "amber",
 ];
 const CARD_LAYOUTS: CardLayout[] = ["classic", "modern", "minimal", "detailed", "compact"];
-const CARD_DESIGNS: CardDesign[] = ["default", "quality-bars"];
+const CARD_DESIGNS: CardDesign[] = ["quality-bars", "text"];
 const STATUS_DESIGNS: StatusDesign[] = ["default", "speed"];
 const GRAPH_DESIGNS: GraphDesign[] = ["circle", "progress", "bar", "minimal"];
 const NODE_VIEW_MODES: NodeViewMode[] = ["grid", "table"];
@@ -170,7 +170,7 @@ const CARD_BLUR_STYLE_PROPERTIES = {
 const DEFAULT_THEME_CONFIG: ThemeConfig = {
   colorTheme: "default",
   cardLayout: "classic",
-  cardDesign: "default",
+  cardDesign: "quality-bars",
   statusDesign: "default",
   graphDesign: "circle",
   showRamDiskTotal: true,

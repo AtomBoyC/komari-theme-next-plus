@@ -2,7 +2,7 @@
   "name": "Komari Next Plus",
   "short": "next-plus",
   "description": "Minimal Komari theme based on komari-next, with enhancements inspired by Komari-Theme-SAO",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "AtomBoyC",
   "url": "https://github.com/AtomBoyC/komari-theme-next-plus",
   "preview": "preview.png",
@@ -46,10 +46,10 @@
         "type": "option",
         "label": "Default card design",
         "options": [
-          "default",
-          "quality-bars"
+          "quality-bars",
+          "text"
         ],
-        "default": "default"
+        "default": "quality-bars"
       },
       {
         "key": "cardBlurEnabled",
@@ -259,8 +259,8 @@
           "zh-CN": "默认卡片设计",
           "en-US": "Default Card Design"
         },
-        "default": "default",
-        "options": "default,quality-bars"
+        "default": "quality-bars",
+        "options": "quality-bars,text"
       },
       {
         "key": "cardBlurEnabled",
@@ -542,8 +542,8 @@
           "zh-CN": "默认卡片设计",
           "en-US": "Default Card Design"
         },
-        "default": "default",
-        "options": "default,quality-bars"
+        "default": "quality-bars",
+        "options": "quality-bars,text"
       },
       {
         "key": "cardBlurEnabled",
@@ -829,8 +829,8 @@
           "zh-CN": "默认卡片设计",
           "en-US": "Default Card Design"
         },
-        "default": "default",
-        "options": "default,quality-bars"
+        "default": "quality-bars",
+        "options": "quality-bars,text"
       },
       {
         "key": "cardBlurEnabled",
@@ -1116,8 +1116,8 @@
           "zh-CN": "默认卡片设计",
           "en-US": "Default Card Design"
         },
-        "default": "default",
-        "options": "default,quality-bars"
+        "default": "quality-bars",
+        "options": "quality-bars,text"
       },
       {
         "key": "cardBlurEnabled",

@@ -134,8 +134,10 @@ export function formatUsedTotalBytes(used: number, total: number): string {
     return `${usedText} / ${totalText} ${totalParts.unit}`;
   }
 
+  // Cross-unit (e.g. 780GB / 3.44TB, 803GB / 22.6TB): attach units tightly so
+  // 4-column fullscreen cards never clip the trailing TB/GB unit.
   const usedText = formatCompactSizeValue(usedParts.value, usedParts.unitIndex);
-  return `${usedText} ${usedParts.unit} / ${totalText} ${totalParts.unit}`;
+  return `${usedText}${usedParts.unit} / ${totalText}${totalParts.unit}`;
 }
 
 /**

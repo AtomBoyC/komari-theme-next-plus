@@ -145,7 +145,7 @@ export default function AdaptiveChart({
           <div className="text-center mt-1 w-full min-w-0">
             <div className="text-xs font-semibold text-foreground/90 truncate">{label}</div>
             {subLabel && (
-              <div className="text-[11px] font-mono tabular-nums text-muted-foreground mt-0.5 truncate">
+              <div className="text-[10.5px] font-mono tabular-nums tracking-tight text-foreground/70 dark:text-muted-foreground mt-0.5 whitespace-nowrap">
                 {subLabel}
               </div>
             )}
@@ -171,7 +171,7 @@ export default function AdaptiveChart({
           <div className="text-center w-full min-w-0">
             <div className="text-xs font-semibold text-foreground/90 truncate">{label}</div>
             {subLabel && (
-              <div className="text-[11px] font-mono tabular-nums text-muted-foreground truncate">
+              <div className="text-[10.5px] font-mono tabular-nums tracking-tight text-foreground/70 dark:text-muted-foreground whitespace-nowrap">
                 {subLabel}
               </div>
             )}
@@ -233,7 +233,7 @@ export default function AdaptiveChart({
           <div className="text-center mt-2 w-full min-w-0">
             <div className="text-xs font-semibold text-foreground/90 truncate">{label}</div>
             {subLabel && (
-              <div className="text-[11px] font-mono tabular-nums text-muted-foreground mt-0.5 truncate">
+              <div className="text-[10.5px] font-mono tabular-nums tracking-tight text-foreground/70 dark:text-muted-foreground mt-0.5 whitespace-nowrap">
                 {subLabel}
               </div>
             )}

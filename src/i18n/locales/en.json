@@ -740,7 +740,11 @@
       },
       "qualityBars": {
         "label": "History Bars",
-        "description": "Latency and packet loss block history"
+        "description": "24h latency & packet loss color bars"
+      },
+      "text": {
+        "label": "Text Only",
+        "description": "Plain text ping statistics"
       }
     },
     "statusDesigns": {

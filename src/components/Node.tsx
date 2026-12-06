@@ -141,7 +141,7 @@ const PING_HISTORY_PLACEHOLDER_POINTS: PingHistoryPoint[] = Array.from(
  */
 function getLatencyBarClass(point: PingHistoryPoint, isLoaded: boolean): string {
   if (!isLoaded || point.total === 0) {
-    return "bg-muted-foreground/18";
+    return "bg-foreground/12 dark:bg-foreground/16";
   }
   if (point.latency === null) {
     // total > 0 && latency === null means 100% packet loss / timeout in this bucket
@@ -163,7 +163,7 @@ function getLatencyBarClass(point: PingHistoryPoint, isLoaded: boolean): string 
  */
 function getLossBarClass(point: PingHistoryPoint, isLoaded: boolean): string {
   if (!isLoaded || point.total === 0 || point.loss === null) {
-    return "bg-muted-foreground/18";
+    return "bg-foreground/12 dark:bg-foreground/16";
   }
   if (point.loss <= 0.1) return "bg-emerald-500";
   if (point.loss <= 5) return "bg-amber-400 dark:bg-amber-500";
@@ -252,16 +252,16 @@ function PingHistoryStrip({
   );
 
   return (
-    <div className="min-w-0 rounded-md border border-border/45 bg-background/45 px-2 py-1.5">
+    <div className="min-w-0 rounded-md border border-border/55 bg-background/55 px-2 py-1.5">
       <div className="mb-1 flex items-center justify-between gap-1.5 text-[10px] leading-none">
-        <span className="truncate text-muted-foreground font-medium">{label}</span>
-        <span className="shrink-0 font-mono tabular-nums font-semibold text-foreground/85">
+        <span className="truncate text-foreground/75 font-medium">{label}</span>
+        <span className="shrink-0 font-mono tabular-nums font-semibold text-foreground/90">
           {value}
         </span>
       </div>
       <div
         ref={stripRef}
-        className="flex h-4.5 gap-[2px] items-stretch"
+        className="flex h-5 gap-[2px] items-stretch"
         onPointerDown={(e) => {
           lastPointerTypeRef.current = e.pointerType;
         }}
@@ -362,7 +362,7 @@ function PingTaskTabs({
         className={`shrink-0 rounded px-1.5 py-0.5 text-[10px] leading-none font-medium transition-colors cursor-pointer ${
           selectedTaskId === null
             ? "bg-primary text-primary-foreground shadow-xs"
-            : "bg-muted/60 text-muted-foreground hover:bg-muted hover:text-foreground"
+            : "border border-border/55 bg-background/65 text-foreground/75 hover:bg-background hover:text-foreground"
         }`}
       >
         {t("ping.allCarriers", { defaultValue: "全部" })}
@@ -378,10 +378,10 @@ function PingTaskTabs({
               e.stopPropagation();
               onSelectTask(active ? null : task.id);
             }}
-            className={`shrink-0 max-w-[4.75rem] truncate rounded px-1.5 py-0.5 text-[10px] leading-none font-medium transition-colors cursor-pointer ${
+            className={`shrink-0 max-w-[5.25rem] truncate rounded px-1.5 py-0.5 text-[10px] leading-none font-medium transition-colors cursor-pointer ${
               active
                 ? "bg-primary text-primary-foreground shadow-xs"
-                : "bg-muted/60 text-muted-foreground hover:bg-muted hover:text-foreground"
+                : "border border-border/55 bg-background/65 text-foreground/75 hover:bg-background hover:text-foreground"
             }`}
           >
             {task.name}
@@ -963,7 +963,7 @@ const Node = ({ basic, live, online, pingStatsEnabled = false }: NodeProps) => {
 
                 <Separator className="opacity-30" />
 
-                {themeConfig.cardDesign === "quality-bars" ? (
+                {themeConfig.cardDesign !== "text" ? (
                   <PingQualityBars
                     pingStats={pingStats}
                     selectedTaskId={selectedPingTaskId}
@@ -1102,7 +1102,7 @@ const Node = ({ basic, live, online, pingStatsEnabled = false }: NodeProps) => {
               <Separator className="opacity-30" />
 
               {/* Ping Statistics */}
-              {themeConfig.cardDesign === "quality-bars" ? (
+              {themeConfig.cardDesign !== "text" ? (
                 <PingQualityBars
                   pingStats={pingStats}
                   selectedTaskId={selectedPingTaskId}
@@ -1243,7 +1243,7 @@ type QueuedPingStatsRow = {
   uuids: string[];
 };
 
-const NODE_GRID_MIN_COLUMN_WIDTH = 320;
+const NODE_GRID_MIN_COLUMN_WIDTH = 340;
 const NODE_GRID_GAP = 24;
 const PING_STATS_ROW_LOAD_DELAY_MS = 400;
 const PING_STATS_ROW_ROOT_MARGIN = "360px 0px";
